@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.quaymatch/customs-auditor",
+  "description": "Zero-retention 4-Way Commercial Invoice, Packing List & B/L Customs Auditor exporting CargoWise CSV/XML, US CBP ACE CSV, and Shopify WAC.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/Palinome-AU/quaymatch-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://quaymatch.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://quaymatch.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for sandbox tools; Bearer ls_live_... API key from https://quaymatch.com/dashboard for live PDF extraction ($0.35/page).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
