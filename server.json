@@ -1,8 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.quaymatch/customs-auditor",
-  "description": "Zero-retention 4-Way Commercial Invoice, Packing List & B/L Customs Auditor exporting CargoWise CSV/XML, US CBP ACE CSV, and Shopify WAC.",
-  "status": "active",
+  "title": "QuayMatch 4-Way Customs & Trade Invoice Auditor",
+  "description": "Zero-retention 4-Way Customs, Packing List & B/L Auditor for CargoWise CSV/XML, ACE & Shopify WAC.",
   "repository": {
     "url": "https://github.com/Palinome-AU/quaymatch-mcp",
     "source": "github"
